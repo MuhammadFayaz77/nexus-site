@@ -59,7 +59,7 @@ export const FEATURES: Feature[] = [
     icon: 'Zap',
     title: 'Performance & SEO',
     description: 'SSR/ISR, image optimization, Core Web Vitals, structured metadata — fast pages that rank and convert.',
-    color: 'from-amber-500 to-orange-500',
+    color: 'from-amber-500 to-orange-500  ',
   },
   {
     id: 'f5',

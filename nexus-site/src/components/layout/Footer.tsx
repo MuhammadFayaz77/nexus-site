@@ -33,8 +33,8 @@ const FOOTER_LINKS = {
 };
 
 const SOCIALS = [
+  { icon: Github, href: 'https://github.com/MuhammadFayaz77', label: 'GitHub' },
   { icon: Twitter, href: '#', label: 'Twitter' },
-{ icon: Github, href: 'https://github.com/MuhammadFayaz77', label: 'GitHub' },
  { icon: Linkedin, href: 'https://www.linkedin.com/in/muhammad-fayaz-91b507326', label: 'LinkedIn' },
   { icon: Youtube, href: '#', label: 'YouTube' },
 ];

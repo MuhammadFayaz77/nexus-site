@@ -112,6 +112,7 @@ export default function Hero() {
             variants={fadeUp}
             className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold leading-[1.05] mb-6 text-balance"
           >
+            
             Full-stack apps{' '}
             <span className="gradient-text">built to ship</span>
           </motion.h1>

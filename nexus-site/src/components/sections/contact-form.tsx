@@ -9,11 +9,12 @@ import type { ContactFormData } from '@/types';
 import { submitContactForm } from '@/lib/submit-contact';
 
 const BUDGET_OPTIONS = [
-  'Under $10K',
-  '$10K – $25K',
-  '$25K – $50K',
-  '$50K – $100K',
-  '$100K+',
+  'Under $1K',
+  '$5K – $10K',
+  '$10K – $15K',
+  '$15K – $20K',
+  '$20K – $25K',
+  '$50K+',
 ];
 
 type FormStatus = 'idle' | 'loading' | 'success' | 'error';
