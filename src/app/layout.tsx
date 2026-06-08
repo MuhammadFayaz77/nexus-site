@@ -39,6 +39,9 @@ export const metadata: Metadata = {
     images: ['/og-image.png'],
   },
   robots: { index: true, follow: true },
+  verification: {
+    google: 'H_3kkHZtcOP4urhRl8UIEyNYm2_XAuHrtegjEIumT1I',
+  },
   manifest: '/site.webmanifest',
   icons: {
     icon: '/favicon.ico',
