@@ -1,8 +1,10 @@
-# Node
+# Dependencies
 node_modules/
-# Build
+
+# Next.js
 .next/
-/out/
+out/
+
 # Env files
 .env
 .env.local
@@ -11,6 +13,14 @@ node_modules/
 .env.production
 env/
 env/*.env
+
+# Debug
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
 # Misc
 .DS_Store
 .vscode/
