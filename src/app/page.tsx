@@ -2,6 +2,7 @@
 // Home page — assembles all hero/feature/cta sections
 // =============================================================
 
+import React from 'react';
 import type { Metadata } from 'next';
 import Hero from '@/components/sections/Hero';
 import Features from '@/components/sections/Features';
