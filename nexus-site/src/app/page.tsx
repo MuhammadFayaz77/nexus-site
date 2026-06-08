@@ -13,8 +13,6 @@ import CTASection from '@/components/sections/CTASection';
 export const metadata: Metadata = {
   title: 'Nexus-site',
   description: 'Next.js, React, Node.js, Express, MongoDB, PostgreSQL — end-to-end apps built for production.',
- 
-  
 };
 
 export default function HomePage() {
@@ -23,7 +21,7 @@ export default function HomePage() {
       <Hero />
       <Features />
       <Stats />
-      <Testimonials/>
+      <Testimonials />
       <CTASection />
     </>
   );

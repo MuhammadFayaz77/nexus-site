@@ -9,6 +9,7 @@ import Footer from '@/components/layout/Footer';
 import '@/styles/globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://nexus.studio'),
   title: {
     default: 'Nexus — Senior Full-Stack Developer',
     template: '%s | Nexus',
